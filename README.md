@@ -39,6 +39,18 @@ This project uses machine learning to tell DNS tunneling traffic apart from norm
   <img alt="Google Colab" src="https://img.shields.io/badge/Google%20Colab-F9AB00?style=flat&logo=googlecolab&logoColor=white" />
 </p>
 
+### 🛡️ SOC Analyst (Tier 1) tools
+
+<p>
+  <img alt="SIEM" src="https://img.shields.io/badge/SIEM-2E3440?style=flat" />
+  <img alt="SOAR" src="https://img.shields.io/badge/SOAR-4C566A?style=flat" />
+  <img alt="F5 WAF" src="https://img.shields.io/badge/F5%20(WAF)-E4002B?style=flat&logo=f5&logoColor=white" />
+  <img alt="Palo Alto Networks" src="https://img.shields.io/badge/Palo%20Alto-FA582D?style=flat&logo=paloaltonetworks&logoColor=white" />
+  <img alt="Microsoft Defender for Endpoint" src="https://img.shields.io/badge/MDE%20(Microsoft%20Defender%20for%20Endpoint)-0078D4?style=flat" />
+  <img alt="Tenable" src="https://img.shields.io/badge/Tenable-00A6CE?style=flat" />
+  <img alt="Wazuh" src="https://img.shields.io/badge/Wazuh-3595F9?style=flat" />
+</p>
+
 ### 📊 GitHub stats
 
 <p>
