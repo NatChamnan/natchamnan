@@ -1,51 +1,51 @@
-hi, i'm Nat Chamnan, telecommunication and network engineering from Cambodia. my passion for software lies with dreaming up ideas and making them come true with elegant interfaces. i take great care in the experience, architecture, and code quality of the things I build.
+## Hi there, I'm Nat Chamnan 👋
 
-i am also an open-source enthusiast and maintainer. i learned a lot from the open-source community and i love how collaboration and knowledge sharing happened through open-source.
+<p align="center">
+  <img alt="Typing animation" src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=NLP+for+Khmer+%26+English;SOC+Analyst+%E2%86%92+AI+Researcher;Fighting+SMS+scams+in+Cambodia;AI+%C3%97+NLP+%C3%97+Cybersecurity" />
+</p>
 
+I'm from 🇰🇭 Cambodia. I have a bachelor's degree in **Telecommunication and Network Engineering**, and I'm now a **master's student in the MECS program**, researching **SMS spam detection for English and Khmer messages**.
 
-  <img align="right" alt="GIF" src="https://github.com/abhisheknaiidu/abhisheknaiidu/blob/master/code.gif?raw=true" width="500" height="320" />
-  
-- 💬 ask me about anything, i am happy to help;
+My background in networks and my time as a SOC analyst showed me how much harm phishing and scam messages can do. Spam and scam SMS are a growing problem in Cambodia, but very little NLP research has been done for Khmer, and that gap is what I want to help close.
 
-**languages and tools:**  
+- 🎓 **Thesis:** *A Hybrid mmBERT-BiLSTM Model for SMS Spam Detection in English and Khmer Messages* (supervisor: Dr. KUY Movsun)
+- 🛡️ **Previously:** SOC Analyst (Tier 1): monitored security alerts, triaged incidents and escalated real threats
+- 🎮 **Currently:** server administrator for **Phnom Penh Roleplay**, a FiveM game server. I manage the server, handle player reports and help keep the community safe
+- 🤖 **Interests:** AI, NLP and cybersecurity, especially where they meet
+- 💬 Ask me about anything, I'm happy to help
 
-<code><img height="20" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/javascript/javascript.png"></code>
-<code><img height="20" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/vue/vue.png"></code>
-<code><img height="20" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/react/react.png"></code>
-<code><img height="20" src="https://raw.githubusercontent.com/github/explore/5c058a388828bb5fde0bcafd4bc867b5bb3f26f3/topics/graphql/graphql.png"></code>
-<code><img height="20" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/nodejs/nodejs.png"></code>
-<code><img height="20" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/cpp/cpp.png"></code>
-<code><img height="20" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/python/python.png"></code>
-<code><img height="20" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/mysql/mysql.png"></code>
-<code><img height="20" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/firebase/firebase.png"></code>
-<code><img height="20" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/git/git.png"></code>
+### 🔬 Research and projects
 
-📊 **this week i spent my time on:**
-<!--START_SECTION:waka-->
+**A Hybrid mmBERT-BiLSTM Model for SMS Spam Detection** *(master's thesis, in progress)*
+This model combines **mmBERT**, a multilingual transformer, with a **BiLSTM** layer to detect spam in both English and Khmer.
 
-```txt
-JavaScript   1 hr 47 mins    ██████████████▒░░░░░░░░░░   56.98 %
-TypeScript   1 hr 17 mins    ██████████▒░░░░░░░░░░░░░░   41.14 %
-Other        2 mins          ▒░░░░░░░░░░░░░░░░░░░░░░░░   01.10 %
-Bash         1 min           ▒░░░░░░░░░░░░░░░░░░░░░░░░   00.79 %
-```
+- ✅ Tested on an English SMS dataset of 5,000+ messages
+- ⏭️ Next step: collect and label a Khmer SMS dataset
 
-<!--END_SECTION:waka-->
+**[DNS Tunneling Traffic Detection](./DNS%20tunneling%20traffic%20detection)**
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/NatChamnan/natchamnan/blob/main/DNS%20tunneling%20traffic%20detection)
+This project uses machine learning to tell DNS tunneling traffic apart from normal DNS traffic. It trains and compares **Random Forest**, **Logistic Regression** and **XGBoost** classifiers, and evaluates them with confusion matrices and ROC/AUC curves.
+`python` · `pandas` · `scikit-learn` · `xgboost` · `matplotlib` · `seaborn`
 
-if you like what i do, maybe consider buying me a coffee/tea 🥺👉👈
+### 🛠️ Languages and tools
 
-<a href="" target="_blank"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-red.png" alt="Buy Me A Coffee" width="150" ></a>
+<p>
+  <img src="https://skillicons.dev/icons?i=python,cpp,js,nodejs,react,vue,graphql,mysql,firebase,git,linux&perline=11" alt="skills" />
+</p>
+<p>
+  <img alt="scikit-learn" src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat&logo=scikit-learn&logoColor=white" />
+  <img alt="pandas" src="https://img.shields.io/badge/pandas-150458?style=flat&logo=pandas&logoColor=white" />
+  <img alt="NumPy" src="https://img.shields.io/badge/NumPy-013243?style=flat&logo=numpy&logoColor=white" />
+  <img alt="Google Colab" src="https://img.shields.io/badge/Google%20Colab-F9AB00?style=flat&logo=googlecolab&logoColor=white" />
+</p>
 
-🚧 **my todoist stats:**
-<!-- TODO-IST:START -->
-🏆  8,004 Karma Points           
-🌸  Completed 0 tasks today           
-✅  Completed 673 tasks so far           
-⏳  Longest streak is 10 days
-<!-- TODO-IST:END -->
+### 📊 GitHub stats
 
+<p>
+  <img alt="GitHub stats" height="165" src="https://github-readme-stats.vercel.app/api?username=NatChamnan&show_icons=true&hide_border=true&count_private=true" />
+  <img alt="Top languages" height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=NatChamnan&layout=compact&hide_border=true" />
+</p>
 
+---
 
-
-
-
+⭐ If you find something useful here, feel free to star the repo, and thanks for stopping by!
