@@ -4,11 +4,12 @@
   <img alt="Typing animation" src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=NLP+for+Khmer+%26+English;SOC+Analyst+%E2%86%92+AI+Researcher;Fighting+SMS+scams+in+Cambodia;AI+%C3%97+NLP+%C3%97+Cybersecurity" />
 </p>
 
-I'm from 🇰🇭 Cambodia. I have a bachelor's degree in **Telecommunication and Network Engineering**, and I'm now a **master's student in the MECS program**, researching **SMS spam detection for English and Khmer messages**.
+I'm from 🇰🇭 Cambodia. I have an Engineer's degree in **Telecommunication and Network Engineering**, and I'm now a **master's student in the MECS program**, researching **SMS spam detection for English and Khmer messages**.
 
 My background in networks and my time as a SOC analyst showed me how much harm phishing and scam messages can do. Spam and scam SMS are a growing problem in Cambodia, but very little NLP research has been done for Khmer, and that gap is what I want to help close.
 
-- 🎓 **Thesis:** *A Hybrid mmBERT-BiLSTM Model for SMS Spam Detection in English and Khmer Messages* (supervisor: Dr. KUY Movsun)
+- 🎓 **Master's thesis:** *A Hybrid mmBERT-BiLSTM Model for SMS Spam Detection in English and Khmer Messages* (supervisor: Dr. KUY Movsun)
+- 🎓 **Engineer's thesis:** *DNS over HTTPS (DoH) Tunneling Traffic Detection with Machine Learning*
 - 🛡️ **Previously:** SOC Analyst (Tier 1): monitored security alerts, triaged incidents and escalated real threats
 - 🎮 **Currently:** server administrator for **Phnom Penh Roleplay**, a FiveM game server. I manage the server, handle player reports and help keep the community safe
 - 🤖 **Interests:** AI, NLP and cybersecurity, especially where they meet
@@ -22,9 +23,9 @@ This model combines **mmBERT**, a multilingual transformer, with a **BiLSTM** la
 - ✅ Tested on an English SMS dataset of 5,000+ messages
 - ⏭️ Next step: collect and label a Khmer SMS dataset
 
-**[DNS Tunneling Traffic Detection](./DNS%20tunneling%20traffic%20detection)**
+**[DNS over HTTPS (DoH) Tunneling Traffic Detection with Machine Learning](./DNS%20tunneling%20traffic%20detection)** *(Engineer's thesis)*
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/NatChamnan/natchamnan/blob/main/DNS%20tunneling%20traffic%20detection)
-This project uses machine learning to tell DNS tunneling traffic apart from normal DNS traffic. It trains and compares **Random Forest**, **Logistic Regression** and **XGBoost** classifiers, and evaluates them with confusion matrices and ROC/AUC curves.
+This project uses machine learning to tell DNS over HTTPS (DoH) tunneling traffic apart from normal DoH traffic. It trains and compares **Random Forest**, **Logistic Regression** and **XGBoost** classifiers, and evaluates them with confusion matrices and ROC/AUC curves.
 `python` · `pandas` · `scikit-learn` · `xgboost` · `matplotlib` · `seaborn`
 
 ### 🛠️ Languages and tools
