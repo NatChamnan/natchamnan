@@ -31,7 +31,7 @@ This project uses machine learning to tell DNS over HTTPS (DoH) tunneling traffi
 ### 🛠️ Languages and tools
 
 <p>
-  <img src="https://skillicons.dev/icons?i=python,cpp,js,nodejs,react,vue,graphql,mysql,firebase,git,linux&perline=11" alt="skills" />
+  <img src="https://skillicons.dev/icons?i=python,cpp,lua,js,nodejs,react,vue,graphql,mysql,firebase,git,linux&perline=12" alt="skills" />
 </p>
 <p>
   <img alt="scikit-learn" src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat&logo=scikit-learn&logoColor=white" />
