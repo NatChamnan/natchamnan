@@ -10,7 +10,7 @@ My background in networks and my time as a SOC analyst showed me how much harm p
 
 - 🎓 **Master's thesis:** *A Hybrid mmBERT-BiLSTM Model for SMS Spam Detection in English and Khmer Messages* (supervisor: Dr. KUY Movsun)
 - 🎓 **Engineer's thesis:** *DNS over HTTPS (DoH) Tunneling Traffic Detection with Machine Learning* (advisor: Mr. PICH Reatrey)
-- 🛡️ **Previously:** SOC Analyst (Tier 1) in a 24/7 SOC: monitored security alerts around the clock, triaged incidents and escalated real threats
+- 🛡️ **Previously:** SOC Analyst (Tier 1) at **Sathapana Bank** in a 24/7 SOC: monitored security alerts around the clock, triaged incidents and escalated real threats
 - 🎮 **Currently:** server administrator for **Phnom Penh Roleplay**, a FiveM game server. I manage the server, handle player reports and help keep the community safe
 - 🤖 **Interests:** AI, NLP and cybersecurity, especially where they meet
 - 💬 Ask me about anything, I'm happy to help
